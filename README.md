@@ -14,7 +14,7 @@ A single-file, privacy-first web application that helps anyone check a hospital 
 - Large text option and print-friendly
 
 ## How to Use
-1. Open `index.html` in any modern browser (Chrome, Safari, Firefox, Edge, or on your phone).
+1. Open Medicalbillone https://ai.studio/apps/5d3246a7-8b74-4d5f-bcbe-e8c99f49b833?fullscreenApplet=true in any modern browser (Chrome, Safari, Firefox, Edge, or on your phone).
 2. It loads demo data so you can see how it works. Click **Clear & Enter My Own Bill** to start with your numbers.
 3. Enter line items from your itemized bill and the amounts your insurance says you owe.
 4. Review the flags and generated email.
