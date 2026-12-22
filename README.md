@@ -1,36 +1,20 @@
 # Global Medical Bill Checker & Action Guide
 
-A single-file, privacy-first web application that helps anyone check a hospital bill against their insurance statement (EOB), spot common errors (duplicates, charges not on the EOB, balance mismatches), generate ready-to-send dispute or refund emails, and find next steps for appeals and escalation — anywhere in the world.
+A privacy-first, single-file web app that helps people audit hospital bills against insurance EOBs, spot errors, generate dispute emails, and find next steps — anywhere in the world.
 
-## Features
-- Interactive bill vs. EOB comparison with automatic error flagging
-- Auto-save of your data privately in the browser (localStorage)
-- Multi-language support (English, Spanish, Chinese, French, German, Swahili, Japanese, Korean, Vietnamese)
-- Mobile-friendly card layout (no sideways scrolling)
-- Photo upload with rotate & zoom for paper bills
-- One-click email generation + “Open in Email App”
-- Negotiation scripts and insurance appeal letter template
-- Region-specific escalation contacts
-- Large text option and print-friendly
+## What it does
+- Compare itemized bills to insurance statements and flag duplicates, mismatches, and unsupported charges
+- Calculate possible overcharges and show what you should actually owe
+- Auto-generate ready-to-send dispute / refund emails
+- Provide negotiation scripts, appeal letter templates, and regional escalation resources
+- Support multi-language use, photo upload of paper bills, and mobile-friendly layout
+- Run 100% in the browser (no accounts, no data uploaded)
 
-## How to Use
-1. Open Medicalbillone https://ai.studio/apps/5d3246a7-8b74-4d5f-bcbe-e8c99f49b833?fullscreenApplet=true in any modern browser (Chrome, Safari, Firefox, Edge, or on your phone).
-2. It loads demo data so you can see how it works. Click **Clear & Enter My Own Bill** to start with your numbers.
-3. Enter line items from your itemized bill and the amounts your insurance says you owe.
-4. Review the flags and generated email.
-5. Copy or open the email, follow the insurance and escalation steps as needed.
+## Quick start
+Open `index.html` in any modern browser. It loads with demo data. Click **Clear & Enter My Own Bill** to use your own numbers.
 
-Everything runs locally in your browser. No data is sent to any server.
-
-## Hosting as a Website
-This is a static single-file app. Easy ways to share it:
-
-- **GitHub Pages**: Put this file in a repository and enable Pages (set the file as the index or rename it to `index.html`).
-- **Netlify / Vercel / Cloudflare Pages**: Drag-and-drop the file (or the folder).
-- **Local**: Just double-click the file or serve the folder with any static server.
-
-## Privacy
-All calculations, saved drafts, and photos stay on your device. Nothing leaves your browser.
+## For hospitals & insurers
+The tool can also be used as a patient transparency resource to reduce billing disputes and improve satisfaction. See the “For Hospitals & Insurers” section inside the app.
 
 ---
-This is general information and a tool to help organize and communicate about bills. It is not legal or medical advice.
+General information only. Not legal or medical advice.
